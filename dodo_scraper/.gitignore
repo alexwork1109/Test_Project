@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+dodo_raw/
+dodo_menu_*.xlsx
